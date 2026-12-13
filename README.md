@@ -52,18 +52,14 @@ Người chơi sẽ phải phải quan sát sơ hở của kẻ thù và thực 
 
 1. **Clone repository:**
    ```bash
-   git clone https://github.com
-   cd HienNguPhieuLuuKi
+   git clone
    ```
 2. **Mở dự án bằng Unity Hub:**
    - Chọn **Add** -> trỏ tới thư mục dự án vừa clone.
    - Đảm bảo chọn đúng phiên bản **Unity 6 (`6000.6.9f1`)**.
 3. **Chạy game:**
-   - Mở scene chính tại `Assets/Scenes/SampleScene.unity`.
+   - Mở scene chính tại `Assets/Scenes/Gameplay/Start`.
    - Nhấn nút **Play** trên Unity Editor để trải nghiệm.
 
 ---
 
-## 📝 Giấy phép (License)
-
-Dự án được phát triển phục vụ mục đích học tập và nghiên cứu lập trình game với Unity.
