@@ -52,7 +52,7 @@ Người chơi sẽ phải phải quan sát sơ hở của kẻ thù và thực 
 
 1. **Clone repository:**
    ```bash
-   git clone
+   git clone "https://github.com/besturl362/Forest-request.git"
    ```
 2. **Mở dự án bằng Unity Hub:**
    - Chọn **Add** -> trỏ tới thư mục dự án vừa clone.
